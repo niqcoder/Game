@@ -12,16 +12,6 @@ Hero Guardian 2.0 is a small platformer built solo in **Godot 4.7** (Mobile rend
 
 The level is built around simple, readable mechanics: patrol enemies, moving platforms, pits that kill you, and 40 coins scattered around.
 
-## Features
-
-- Knight character with idle, walk, run, jump and fall animations
-- **Double-tap run:** tap left or right twice quickly to sprint (250 speed vs. 100 for walking)
-- Slime enemies that patrol back and forth, turning around with raycasts when they hit a wall
-- Moving platforms (animated with `AnimationPlayer`)
-- 40 collectible coins with a pooled sound system (so rapid pickups don't cut each other off)
-- Death zones with a slow-motion death, then an automatic level restart
-- Parallax sky background and background music
-- On-screen touch buttons (left, right, jump)
 
 ## Controls
 
@@ -71,21 +61,6 @@ hero-guardian/
 ├── brackeys_platformer_assets/  # Tileset, coin, slime, sounds, music
 └── addons/admob/      # AdMob plugin (installed, not active in gameplay yet)
 ```
-
-## Development Notes
-
-- Developed entirely on a mobile device.
-- Autoloads: `SFX` (sound pool) and `Music`.
-- The AdMob plugin is installed and an interstitial ad call exists in `killzone.gd`, but it is commented out, so the game currently shows no ads.
-
-## Roadmap
-
-- [ ] Win condition when all 40 coins are collected (the level says "collect all coins to win but doesn't handle win condition")
-- [ ] Combat (the hero has attack animations that aren't wired up yet)
-- [ ] More levels
-- [ ] Title screen and menus
-- [ ] Coin counter on screen
-- [ ] Ads and monetization, once asset licenses allow it (see below)
 
 ## Credits
 
